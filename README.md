@@ -1,6 +1,6 @@
 # Income Prediction with Boosting Stacking Ensemble
 
-패턴인식 수업 팀 프로젝트 (Team 11, 4인, 2026.04–2026.06) · 이화여자대학교
+패턴인식 수업 팀 프로젝트 (Team 11, 4인, 2026.04–2026.06)
 **성능 상위 팀으로 선정되어 수업 최종 발표 진행**
 
 인구·직업 정보(나이, 학력, 직업, 근로시간, 자본 이득 등)로 연 소득이 $50K를 넘는지 예측하는 이진 분류 과제입니다. 단일 모델 5종을 팀원별로 튜닝한 뒤, 상위 부스팅 모델 3개를 묶은 **Stacking 앙상블**을 최종 제출 모델로 선택했습니다.
@@ -11,7 +11,7 @@
 
 <sub>Stratified 5-Fold OOF 기준. 평가지표 (F1 + AUC) / 2는 과제 공식 지표입니다.</sub>
 
-## My Role (김승원, 팀장)
+## My Role (팀장)
 
 | 담당 | 내용 | 노트북 |
 |---|---|---|
@@ -95,9 +95,9 @@ Base model OOF 예측 확률 간 상관관계:
 income-prediction-ensemble/
 ├── notebooks/
 │   ├── 01_eda.ipynb                # EDA·결측 분석
-│   ├── 02_preprocessing.ipynb      # 전처리·파생변수 (김승원)
-│   ├── 03_single_models.ipynb      # 단일 모델 5종 튜닝 (팀원별)
-│   └── 04_stacking_ensemble.ipynb  # 최종 Stacking 모델 (김승원)
+│   ├── 02_preprocessing.ipynb      # 전처리·파생변수
+│   ├── 03_single_models.ipynb      # 단일 모델 5종 튜닝
+│   └── 04_stacking_ensemble.ipynb  # 최종 Stacking 모델
 ├── data/README.md                  # 데이터 설명 (원본 미포함)
 ├── results/                        # 주요 그래프
 ├── docs/report.pdf                 # 최종 보고서 (43쪽)
@@ -112,7 +112,3 @@ income-prediction-ensemble/
    pip install -r requirements.txt
    ```
 3. `notebooks/`에서 01 → 04 순서로 실행합니다. 02가 `data/processed/`를 만들고, 04가 `outputs/prediction.csv`를 만듭니다.
-
-## Team
-
-김승원(팀장) · 박솔비 · [성]은별 · [이름]
